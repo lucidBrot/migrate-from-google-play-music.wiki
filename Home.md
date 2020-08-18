@@ -13,3 +13,7 @@ This script is part of a bigger goal: Moving away from Google Play Music to a fu
     Not yet looked more closely at this.
 
 * On the PC I have the same problem as on the Phone: I need relative path support, and I need a player that by defaults writes any changes back to disk. I will update this when I've got lucky. So far, I think [AIMP](aimp.ru) which otherwise looks great does not support the latter. Perhaps a less beautiful player like foobar2000 would do the trick...
+
+* On the Phone, I can say that blackPlayer *almost* works well enough and PowerAMP seems to work well enough, but I have not tested both very well yet.
+  From the blackPlayer reddit:  
+  [![](https://i.imgur.com/k8zAgzKl.png)](https://www.reddit.com/r/blackplayer/comments/i9xkrm/gpm_replacement/g1ymnq5?utm_source=share&utm_medium=web2x)
