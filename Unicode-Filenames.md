@@ -1,0 +1,2 @@
+If your music file paths contain non-`latin1` characters, you might care about only using `.m3u8` files with PowerAMP for now.
+See https://twitter.com/LucidBrot/status/1337802835677892608 for a short story on this.
