@@ -6,7 +6,7 @@ This script is part of a bigger goal: Moving away from Google Play Music to a fu
 
 * If you have an always-running device e.g. a raspberry pi or a NAS, it would be cool to be able to stream music from there through the browser. I am running an OpenVPN Server on my NAS to be able to get into the local network - and then the question remains how to access the music. So far I am considering:  
   * [koel](https://koel.dev/)
-    This looks great but it is hard to install on [some synology architectuers](https://github.com/koel/koel/issues/1243) because they don't support docker. I have not yet been able to test how easy it is to update playlists by modifying the filesystem, but in the worst case it has an API.
+    This looks great but it is hard to install on [some synology architectures](https://github.com/koel/koel/issues/1243) because they don't support docker. I have not yet been able to test how easy it is to update playlists by modifying the filesystem, but in the worst case it has an API.
   * [subsonic](http://www.subsonic.org)
     Not yet looked more closely at this.
   * [mstram](https://github.com/IrosTheBeggar/mStream)
