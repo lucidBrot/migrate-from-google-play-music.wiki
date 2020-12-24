@@ -1,5 +1,5 @@
 ### Koel
-As mentioned on the main page of this wiki, I did not manage to install koel on my synology NAS.
+As mentioned on the [main page](https://github.com/lucidBrot/migrate-from-google-play-music/wiki) of this wiki, I did not manage to install koel on my synology NAS.
 
 ### Jellyfin
 I did not personally try it, but I received this elaborate email about it from a user of Jellyfin:
