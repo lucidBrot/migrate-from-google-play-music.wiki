@@ -11,6 +11,8 @@ This script is part of a bigger goal: Moving away from Google Play Music to a fu
     Not yet looked more closely at this.
   * [mstram](https://github.com/IrosTheBeggar/mStream)
     Not yet looked more closely at this.
+  * [jellyfin](https://github.com/jellyfin/jellyfin)
+    Not yet looked at it personally, but I have received an email by a user of jellyfin, hinting that it may be what I'm looking for. Their e-mail is actually quite elaborate, so I have added it on a subpage in this wiki. At least for the meantime until I get to trying it out myself.
 
 * On the PC I have the same problem as on the Phone: I need relative path support, and I need a player that by defaults writes any changes back to disk. I will update this when I've got lucky. So far, I think [AIMP](aimp.ru) which otherwise looks great does not support the latter. Perhaps a less beautiful player like foobar2000 would do the trick...
 
