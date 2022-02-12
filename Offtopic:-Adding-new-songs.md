@@ -6,6 +6,7 @@ But I was not sure how exactly it works and it is likely not the same thing as "
 
 Now I can listen to that playlist on the phone on shuffle and assign the songs to playlists. Once I want, I remove it from that `unassigned` playlist.
 
+### Update Unordered Songs
 This script could run at cron. But for now I will just run it manually after downloading a few songs to the `UNASSIGNED_SONGS_DIR`.
 
 ```python
@@ -18,12 +19,12 @@ THIS_FILEs_DIR = pathlib.Path(__file__).parent.absolute()
 UNASSIGNED_SONGS_DIR = os.path.join(THIS_FILEs_DIR, "songs")
 PERMANENT_SONGS_DIR_PARENT = os.path.join(THIS_FILEs_DIR, "../")
 VERBOSE = True
-UNASSIGNED_PLST_NAME = "unassigned.m3u"
+UNASSIGNED_PLST_NAME = "unassigned.m3u8"
 UNASSIGNED_PLST_PATH = os.path.join(THIS_FILEs_DIR, "../", "playlists_relative/", UNASSIGNED_PLST_NAME)
 
 def add_to_unassigned_playlist(songfile_path: pathlib.Path):
     # open file for appending, create if not exists
-    with open(UNASSIGNED_PLST_PATH, "a+") as plst:
+    with open(UNASSIGNED_PLST_PATH, "a+", encoding="utf-8") as plst:
         relative_song_path = os.path.relpath(songfile_path, UNASSIGNED_PLST_PATH)
         # append
         plst.write(relative_song_path+"\n")
